@@ -20,8 +20,8 @@ const areas = [
   {
     id: 'learning',
     name: ['Machine Learning', '머신러닝'],
-    topics: ['Graph neural networks, learning for wireless systems', '그래프 신경망, 무선통신을 위한 학습 기법'],
-    summary: ['A network changes as users join and leave. We use graph neural networks to design beamforming methods that can adapt when the number of users or antennas changes.', '사용자가 접속하거나 이탈하면 네트워크 구성도 달라집니다. 사용자 수나 안테나 수가 달라져도 적용할 수 있는 빔포밍 기법을 그래프 신경망으로 설계합니다.'],
+    topics: ['AI for next-generation wireless networks', '차세대 무선 네트워크를 위한 인공지능'],
+    summary: ['How can wireless networks adapt to conditions they have never encountered? We study how AI can steer beams and allocate resources in real time as users move and traffic patterns change.', '무선 네트워크는 처음 접하는 환경에 어떻게 적응할 수 있을까요? 사용자의 이동과 트래픽 변화에 맞춰 인공지능이 실시간으로 빔의 방향을 조절하고 무선 자원을 할당하는 방법을 연구합니다.'],
     papers: ['j8', 'c13', 'j6']
   }
 ];
