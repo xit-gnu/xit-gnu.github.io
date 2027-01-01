@@ -1,0 +1,346 @@
+// IDs are permanent. New entries can be added without renumbering older work.
+// An asterisk marks the author's role as shown on the X-IT Lab publications page.
+// DOI values are verified against Crossref. Leave the field empty if unverified.
+window.papers = [
+  {
+    id: "j16",
+    title: "Fronthaul Quantization Noise as Cooperative Cover in Cell-Free Massive MIMO System",
+    authors: "J. Kim, K. W. Sung, and D. Yu",
+    year: 2026,
+    type: "journal",
+    status: "preparation",
+    venue: "",
+    details: "2026",
+    doi: ""
+  },
+  {
+    id: "j15",
+    title: "Plasma-Constrained Detection and Energy Allocation for Coded Communications",
+    authors: "J. Kim, H. Shim, and S.-H. Park",
+    year: 2026,
+    type: "journal",
+    status: "preparation",
+    venue: "",
+    details: "2026",
+    doi: ""
+  },
+  {
+    id: "j14",
+    title: "On the Feasibility of Constructive Pilot Sharing in Uplink Massive MIMO with MR Combining",
+    authors: "E. Wennemo, *J. Kim, K. W. Sung, and E. Björnson",
+    year: 2026,
+    type: "journal",
+    status: "submitted",
+    venue: "IEEE Wireless Communications Letters",
+    details: "2026",
+    doi: ""
+  },
+  {
+    id: "j13",
+    title: "Beyond Iterative Optimization: Structure-Exploiting Quasi-One-Shot Max-Min Beamforming for Massive MIMO",
+    authors: "D. Yu, M. B. Masshadi, R. Tafazolli, *J. Kim, and E. Björnson",
+    year: 2026,
+    type: "journal",
+    status: "submitted",
+    venue: "IEEE Transactions on Vehicular Technology",
+    details: "2026",
+    doi: ""
+  },
+  {
+    id: "j12",
+    title: "User Grouping for Joint Bandwidth Allocation and Beamforming in Multiuser MISO Systems",
+    authors: "J. Kim, D. Kim, and D. Yu",
+    year: 2026,
+    type: "journal",
+    status: "published",
+    venue: "Sensors",
+    details: "vol. 26, no. 23, Art. 7710, Dec. 2026",
+    doi: "10.3390/s26237710"
+  },
+  {
+    id: "j11",
+    title: "Composite Digital-Analog Beamforming Architecture for 6G Upper-Mid Band User Equipment",
+    authors: "D. Park, J. Kim, and B. C. Chung",
+    year: 2026,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Wireless Communications Letters",
+    details: "vol. 15, pp. 3254–3258, May 2026",
+    doi: "10.1109/LWC.2026.3695164"
+  },
+  {
+    id: "j10",
+    title: "Multi-Antenna Users in Cell-Free Massive MIMO: Stream Allocation and Necessity of Downlink Pilots",
+    authors: "E. B. Kama, *J. Kim, and E. Björnson",
+    year: 2026,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Transactions on Communications",
+    details: "vol. 74, pp. 2405–2419, Jan. 2026",
+    doi: "10.1109/TCOMM.2025.3647734"
+  },
+  {
+    id: "j9",
+    title: "Accelerating Multi-UAV Collaborative Sensing Data Collection: A Hybrid TDMA-NOMA-Cooperative Transmission in Cell-Free MIMO Networks",
+    authors: "E. Park, *J. Kim, S.-H. Park, O. Simeone, and S. Shamai (Shitz)",
+    year: 2025,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Internet of Things Journal",
+    details: "vol. 12, no. 6, pp. 7086–7099, Mar. 2025",
+    doi: "10.1109/JIOT.2024.3492709"
+  },
+  {
+    id: "j8",
+    title: "A Bipartite Graph Neural Network Approach for Scalable Beamforming Optimization",
+    authors: "J. Kim, H. Lee, S.-E. Hong, and S.-H. Park",
+    year: 2023,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Transactions on Wireless Communications",
+    details: "vol. 22, no. 1, pp. 333–347, Jan. 2023",
+    doi: "10.1109/TWC.2022.3193138"
+  },
+  {
+    id: "j7",
+    title: "Learning Optimal Fronthauling and Decentralized Edge Computation in Fog Radio Access Networks",
+    authors: "H. Lee, J. Kim, and S.-H. Park",
+    year: 2021,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Transactions on Wireless Communications",
+    details: "vol. 20, no. 9, pp. 5599–5612, Sep. 2021",
+    doi: "10.1109/TWC.2021.3068578"
+  },
+  {
+    id: "j6",
+    title: "Learning Robust Beamforming for MISO Downlink Systems",
+    authors: "J. Kim, H. Lee, and S.-H. Park",
+    year: 2021,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Communications Letters",
+    details: "vol. 25, no. 6, pp. 1916–1920, Jun. 2021",
+    doi: "10.1109/LCOMM.2021.3063707"
+  },
+  {
+    id: "j5",
+    title: "Deep Learning Methods for Universal MISO Beamforming",
+    authors: "J. Kim, H. Lee, S.-E. Hong, and S.-H. Park",
+    year: 2020,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Wireless Communications Letters",
+    details: "vol. 9, no. 11, pp. 1894–1898, Nov. 2020",
+    doi: "10.1109/LWC.2020.3007198"
+  },
+  {
+    id: "j4",
+    title: "Broadcast Coding and Successive Refinement for Layered UE Cooperation in Multi-User Downlink",
+    authors: "J. Kim and S.-H. Park",
+    year: 2020,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Wireless Communications Letters",
+    details: "vol. 9, no. 6, pp. 893–896, Jun. 2020",
+    doi: "10.1109/LWC.2020.2974462"
+  },
+  {
+    id: "j3",
+    title: "Layered Inter-Cluster Cooperation Scheme for Backhaul-Constrained C-RAN Uplink Systems in the Presence of Inter-Cluster Interference",
+    authors: "J. Kim and S.-H. Park",
+    year: 2020,
+    type: "journal",
+    status: "published",
+    venue: "Entropy",
+    details: "vol. 22, no. 5, Art. 554, May 2020",
+    doi: "10.3390/e22050554"
+  },
+  {
+    id: "j2",
+    title: "An Efficient Rate-Splitting Multiple Access Scheme for the Downlink of C-RAN Systems",
+    authors: "D. Yu, J. Kim, and S.-H. Park",
+    year: 2019,
+    type: "journal",
+    status: "published",
+    venue: "IEEE Wireless Communications Letters",
+    details: "vol. 8, no. 6, pp. 1555–1558, Dec. 2019",
+    doi: "10.1109/LWC.2019.2927206"
+  },
+  {
+    id: "j1",
+    title: "Energy-Efficient Joint Design of Fronthaul and Edge Links for Cache-Aided C-RAN Systems with Wireless Fronthaul",
+    authors: "J. Kim, D. Yu, S.-E. Hong, and S.-H. Park",
+    year: 2019,
+    type: "journal",
+    status: "published",
+    venue: "Entropy",
+    details: "vol. 21, no. 9, Art. 860, Sep. 2019",
+    doi: "10.3390/e21090860"
+  },
+  {
+    id: "c15",
+    title: "Downlink Pilots Are Essential for Cell-Free Massive MIMO with Multi-Antenna Users",
+    authors: "E.-B. Kama, J. Kim, and E. Björnson",
+    year: 2024,
+    type: "conference",
+    status: "published",
+    venue: "IEEE Wireless Communications and Networking Conference (WCNC)",
+    details: "Dubai, UAE, Apr. 2024",
+    doi: "10.1109/WCNC57260.2024.10570902"
+  },
+  {
+    id: "c14",
+    title: "Unified Learning for Energy and Spectral Efficient Beamforming",
+    authors: "J. Kim and E. Björnson",
+    year: 2023,
+    type: "conference",
+    status: "published",
+    venue: "IEEE International Workshop on Computational Advances in Multi-Sensor Adaptive Processing (CAMSAP)",
+    details: "Los Sueños, Costa Rica, Dec. 2023",
+    doi: "10.1109/CAMSAP58249.2023.10403432"
+  },
+  {
+    id: "c13",
+    title: "Autoencoding Graph Neural Networks for Scalable Transceiver Design",
+    authors: "J. Kim, H. Lee, and S.-H. Park",
+    year: 2022,
+    type: "conference",
+    status: "published",
+    venue: "IEEE Vehicular Technology Conference (VTC Fall)",
+    details: "London, UK, Sep. 2022",
+    doi: "10.1109/VTC2022-FALL57202.2022.10012954"
+  },
+  {
+    id: "c12",
+    title: "Robust Wireless Fronthauling Methods for Decentralized Deep Learning in Fog-RAN",
+    authors: "H. Lee, J. Kim, and S.-H. Park",
+    year: 2021,
+    type: "conference",
+    status: "published",
+    venue: "International Conference on Information and Communication Technology Convergence (ICTC)",
+    details: "Jeju, Korea, Oct. 2021",
+    doi: "10.1109/ICTC52510.2021.9621080"
+  },
+  {
+    id: "c11",
+    title: "Deep Learning-Assisted Beamforming Design and BER Evaluation in Multi-User Downlink Systems",
+    authors: "J. Kim, H. Lee, S.-E. Hong, and S.-H. Park",
+    year: 2021,
+    type: "conference",
+    status: "published",
+    venue: "International Conference on Ubiquitous and Future Networks (ICUFN)",
+    details: "Jeju, Korea, Aug. 2021",
+    doi: "10.1109/ICUFN49451.2021.9528786"
+  },
+  {
+    id: "c10",
+    title: "Joint Design of Power Control and SIC Decoding Order for Max-Min Fairness Optimization in Uplink NOMA Systems",
+    authors: "Jongmin Kim, J. Kim, and S.-H. Park",
+    year: 2021,
+    type: "conference",
+    status: "published",
+    venue: "International Conference on Information Networking (ICOIN)",
+    details: "Jeju, Korea, Jan. 2021",
+    doi: "10.1109/ICOIN50884.2021.9333915"
+  },
+  {
+    id: "c9",
+    title: "Flexible Connectivity Level Control via Rate Splitting in Fog RAN Downlink With Finite-Capacity Backhaul",
+    authors: "J. Kim, H. Lee, S.-E. Hong, and S.-H. Park",
+    year: 2020,
+    type: "conference",
+    status: "published",
+    venue: "International Conference on Information and Communication Technology Convergence (ICTC)",
+    details: "Jeju, Korea, Oct. 2020",
+    doi: "10.1109/ICTC49870.2020.9289171"
+  },
+  {
+    id: "c8",
+    title: "Inter-Tenant Cooperative Reception for C-RAN Systems With Spectrum Pooling",
+    authors: "J. Kim, D. Yu, S.-H. Park, O. Simeone, and S. Shamai (Shitz)",
+    year: 2020,
+    type: "conference",
+    status: "published",
+    venue: "IEEE International Conference on Communications (ICC)",
+    details: "Dublin, Ireland, Jun. 2020",
+    doi: "10.1109/ICC40277.2020.9148896"
+  },
+  {
+    id: "c7",
+    title: "Enhancing C-RAN Downlink Performance via Inter-UE D2D Cooperation",
+    authors: "D. Yu, J. Kim, and S.-H. Park",
+    year: 2019,
+    type: "conference",
+    status: "published",
+    venue: "Asia-Pacific Conference on Communications (APCC)",
+    details: "Ho Chi Minh City, Vietnam, Nov. 2019",
+    doi: "10.1109/APCC47188.2019.9026484"
+  },
+  {
+    id: "c6",
+    title: "Grouped NOMA Multicast Transmission for F-RAN With Wireless Fronthaul and Edge Caching",
+    authors: "J. Kim, D. Yu, S.-H. Moon, and S.-H. Park",
+    year: 2019,
+    type: "conference",
+    status: "published",
+    venue: "International Symposium on Wireless Communication Systems (ISWCS)",
+    details: "Oulu, Finland, Aug. 2019",
+    doi: "10.1109/ISWCS.2019.8877136"
+  },
+  {
+    id: "c5",
+    title: "Energy Efficient Power Control and Relaying for C-RAN Uplink With Wireless Fronthaul",
+    authors: "D. Yu, J. Kim, S.-E. Hong, and S.-H. Park",
+    year: 2018,
+    type: "conference",
+    status: "published",
+    venue: "IEEE Region 10 Conference (TENCON)",
+    details: "Jeju, Korea, Oct. 2018 (Invited)",
+    doi: "10.1109/TENCON.2018.8650529"
+  },
+  {
+    id: "c4",
+    title: "Distributed Uplink Reception for D2D Underlaid C-RAN Systems with Fronthaul Constraints",
+    authors: "J. Kim, D. Yu, I.-K. Choi, S.-E. Hong, and S.-H. Park",
+    year: 2018,
+    type: "conference",
+    status: "published",
+    venue: "IEEE Vehicular Technology Conference (VTC Fall)",
+    details: "Chicago, USA, Aug. 2018",
+    doi: "10.1109/VTCFALL.2018.8690761"
+  },
+  {
+    id: "c3",
+    title: "Joint Design of Power Control and Fronthaul Quantization Strategies for C-RAN and D2D Coexisting System",
+    authors: "J. Kim, D. Yu, I.-K. Choi, and S.-H. Park",
+    year: 2018,
+    type: "conference",
+    status: "published",
+    venue: "IEEE Vehicular Technology Conference (VTC Fall)",
+    details: "Chicago, USA, Aug. 2018",
+    doi: "10.1109/VTCFALL.2018.8690678"
+  },
+  {
+    id: "c2",
+    title: "Optimized Superposition Coding for Hybrid Soft-Transfer and Hard-Transfer Fronthauling in Fronthaul-Constrained C-RAN Systems",
+    authors: "D. Yu, J. Kim, I.-K. Choi, and S.-H. Park",
+    year: 2017,
+    type: "conference",
+    status: "published",
+    venue: "International Conference on Information and Communication Technology Convergence (ICTC)",
+    details: "Jeju, Korea, Oct. 2017 (Invited)",
+    doi: "10.1109/ICTC.2017.8190753"
+  },
+  {
+    id: "c1",
+    title: "Joint Design of Interference Spin and Linear Transceivers for Two-Way Multi-Link Interference Networks",
+    authors: "J. Kim, C. Lee, D. Yu, S.-H. Park, and Y. Jeong",
+    year: 2017,
+    type: "conference",
+    status: "published",
+    venue: "International Symposium on Information Technology Convergence (ISITC)",
+    details: "Shijiazhuang, China, Oct. 2017",
+    doi: ""
+  }
+];
