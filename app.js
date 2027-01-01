@@ -11,7 +11,6 @@ const icons = {
   announce: '<path d="M8 9h-4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h4l9 4V5L8 9v6M5 15l1.5 6h3l-1.5-6"/><path d="M20 8l1.6-1.5M20.5 12H23M20 16l1.6 1.5" stroke="var(--orange)"/>',
   mail: '<rect x="2.5" y="4.5" width="19" height="15" rx="2.6"/><path d="m3 6 9 7 9-7"/>',
   cap: '<path d="m1 9 11-5 11 5-11 5zM5 11v5q7 5.5 14 0v-5M22 10v6"/>',
-  file: '<path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8zM14 2v6h6M8 12h8M8 16h6"/>',
   branch: '<circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 7.5v9M18 8.5v.8c0 5.5-12 1-12 7.2"/>',
   sun: '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/>',
   moon: '<path d="M20.8 13.2A9 9 0 0 1 10.7 3a9 9 0 1 0 10.1 10.2Z"/>',
@@ -60,11 +59,11 @@ function endnote() {
       <a href="tel:+82557729171">${t('+82 55 772 9171','055-772-9171')}</a></div>
     </div>`;
 }
-function actions({showCV = false} = {}) {
+function actions() {
   return `<div class="actions">
     <a class="btn primary" href="mailto:junbeom@gnu.ac.kr">${icon('mail')}${t('Email','이메일')}</a>
     ${external(scholar, icon('cap') + 'Google Scholar','btn')}
-    ${showCV ? external('./assets/Junbeom-Kim-CV.pdf',icon('file') + 'CV','btn') : ''}</div>`;
+  </div>`;
 }
 function areaIcon(name) {
   const dot = (x,y) => `<circle cx="${x}" cy="${y}" r="3.2" class="node"/>`;
@@ -133,7 +132,7 @@ function profile() {
   return `<div class="wrap page narrow">
     <div class="bio"><img src="./assets/junbeom-kim.jpg" width="172" height="218" alt="${t('Junbeom Kim','김준범')}">
       <div><h1>${t('Junbeom Kim','김준범')} <span>${t('김준범','Junbeom Kim')}</span></h1>
-        <p>${t('I am an assistant professor in the Department of AI Information Engineering at Gyeongsang National University in Jinju, South Korea. At X-IT Lab, I work on physical-layer wireless communications, signal processing and machine learning.','경상국립대학교 AI정보공학과 조교수 김준범입니다. X-IT 연구실에서 무선통신 물리계층 기술과 신호처리 최적화, 머신러닝을 연구합니다.')}</p>${actions({showCV:true})}</div>
+        <p>${t('I am an assistant professor in the Department of AI Information Engineering at Gyeongsang National University in Jinju, South Korea. At X-IT Lab, I work on physical-layer wireless communications, signal processing and machine learning.','경상국립대학교 AI정보공학과 조교수 김준범입니다. X-IT 연구실에서 무선통신 물리계층 기술과 신호처리 최적화, 머신러닝을 연구합니다.')}</p>${actions()}</div>
     </div>
     <section class="part"><h2>${t('Appointments & Education','경력 및 학력')}</h2>
     <ol class="career">${career.map(([d,title,desc])=>`<li><span>${d}</span><div><h3>${title}</h3><p>${desc}</p></div></li>`).join('')}</ol></section>
